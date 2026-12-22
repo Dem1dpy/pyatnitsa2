@@ -1,0 +1,9 @@
+﻿.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.env
